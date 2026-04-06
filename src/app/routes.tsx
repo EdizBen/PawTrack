@@ -48,4 +48,4 @@ export const router = createBrowserRouter([
       { path: "iletisim", Component: Contact },
     ],
   },
-]);
+], { basename: '/PawTrack/' });
